@@ -388,6 +388,44 @@
   .analysis-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.22;pointer-events:none}
   .analysis-inner{position:relative;z-index:1}
   .kelly-photo{width:100%;height:420px;object-fit:cover;object-position:top center;border-radius:18px;margin-bottom:24px;display:block}
+
+  /* ---------- Product detail (restored from original site) ---------- */
+  .free-offers{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:36px;position:relative;z-index:1}
+  .free-offer{display:block;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);border-radius:var(--radius);padding:28px;text-decoration:none;color:#eaf2ff;transition:background .15s ease,transform .15s ease}
+  .free-offer:hover{background:rgba(255,255,255,.18);transform:translateY(-3px)}
+  .free-offer h3{color:#fff;font-size:1.25rem;margin-bottom:10px}
+  .free-offer p{color:#dbe7f7;font-size:.98rem;max-width:none}
+  .free-offer .offer-cta{display:inline-flex;align-items:center;gap:7px;margin-top:16px;color:#ffb37a;font-weight:800}
+  .product-category{margin-top:52px}
+  .product-category:first-of-type{margin-top:8px}
+  .category-head{display:flex;align-items:center;gap:18px;margin-bottom:24px}
+  .category-pill{display:inline-block;background:var(--sky);color:#fff;font-size:.8rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:9px 18px;border-radius:999px;white-space:nowrap}
+  .category-head::after{content:"";flex:1;height:1px;background:var(--line)}
+  .product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .product-card{display:flex;flex-direction:column}
+  .product-card h3{margin-bottom:10px}
+  .product-card p{font-size:.97rem}
+  .product-card.wide{grid-column:span 3}
+  .product-card .learn{color:var(--teal)}
+  .stat-callout{margin:20px 0 4px;background:linear-gradient(135deg,rgba(249,115,22,.12),rgba(11,99,246,.10));border:1px solid rgba(249,115,22,.35);border-radius:14px;padding:18px 22px}
+  .stat-callout .stat{font-size:1.7rem;font-weight:850;color:var(--navy);letter-spacing:-.02em;line-height:1.15}
+  .stat-callout .stat-sub{color:var(--muted);font-size:.92rem;margin-top:4px}
+  .check-list{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:11px}
+  .check-list.two-col{grid-template-columns:1fr 1fr;column-gap:28px}
+  .check-list li{position:relative;padding-left:30px;color:var(--body);font-size:.97rem}
+  .check-list li::before{content:"\2713";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:rgba(249,115,22,.14);color:var(--teal);font-weight:900;font-size:.8rem;display:grid;place-items:center}
+  .product-links{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:20px}
+  @media (max-width:900px){
+    .product-grid{grid-template-columns:1fr 1fr}
+    .product-card.wide{grid-column:span 2}
+    .free-offers{grid-template-columns:1fr}
+  }
+  @media (max-width:600px){
+    .product-grid{grid-template-columns:1fr}
+    .product-card.wide{grid-column:span 1}
+    .check-list.two-col{grid-template-columns:1fr}
+    .category-pill{white-space:normal}
+  }
 </style>
 </head>
 <body>
@@ -472,6 +510,19 @@
       <a class="btn btn-white" href="#contact">Request My Free Analysis
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </a>
+
+      <div class="free-offers">
+        <a class="free-offer" href="#contact">
+          <h3>Free SEO &amp; GEO Scan</h3>
+          <p>We&rsquo;ll review your website, local search presence, and AI discoverability to identify opportunities to improve traditional search rankings and visibility in AI-generated answers.</p>
+          <span class="offer-cta">Request Your Free Scan <span aria-hidden="true">&rarr;</span></span>
+        </a>
+        <a class="free-offer" href="https://bookings.cloud.microsoft/bookwithme/user/4ce9a676c05544d6b62f9c4e2c23b3df@localiq.com?anonymous&amp;ep=signature" target="_blank" rel="noopener">
+          <h3>Free Marketing Strategy Consultation</h3>
+          <p>Sit down with Kelly for a no-pressure strategy session. We&rsquo;ll review your current marketing, identify gaps, and build a custom growth roadmap for your business.</p>
+          <span class="offer-cta">Book Your Free Session <span aria-hidden="true">&rarr;</span></span>
+        </a>
+      </div>
     </div>
   </div>
 
@@ -483,52 +534,210 @@
         <h2>Everything You Need to Dominate Your Market</h2>
         <p>Stop juggling multiple vendors. We provide a complete, integrated marketing ecosystem designed to generate measurable growth across every channel.</p>
       </div>
-      <div class="grid-3">
-        <article class="card service-card">
-          <span class="icon-tile"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span>
-          <h3>Paid Search &amp; Social</h3>
-          <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
-        </article>
-        <article class="card service-card">
-          <span class="icon-tile"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></span>
-          <h3>Cross-Media Solutions</h3>
-          <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
-        </article>
-        <article class="card service-card">
-          <span class="icon-tile"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
-          <h3>Branded Content</h3>
-          <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
-        </article>
-        <article class="card service-card">
-          <span class="icon-tile"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="13" rx="2"/><path d="M10 9.5l5 2.5-5 2.5z" fill="currentColor" stroke="none"/><path d="M8.5 21.5h7"/></svg></span>
-          <h3>Display &amp; Streaming</h3>
-          <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
-        </article>
-        <article class="card service-card">
-          <span class="icon-tile"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 1114 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.8"/></svg></span>
-          <h3>Location &amp; Social</h3>
-          <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
-        </article>
-        <article class="card service-card">
-          <span class="icon-tile"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></span>
-          <h3>SEO, GEO &amp; Web</h3>
-          <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
-        </article>
-        <article class="card service-card">
-          <span class="icon-tile"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></span>
-          <h3>Tracking &amp; Analytics</h3>
-          <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
-        </article>
-        <article class="card service-card">
-          <span class="icon-tile"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
-          <h3>Print &amp; Direct Mail</h3>
-          <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
-        </article>
-        <article class="card service-card">
-          <span class="icon-tile"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></span>
-          <h3>AI Automation</h3>
-          <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
-        </article>
+      <div class="product-category">
+        <div class="category-head"><span class="category-pill">Paid Search &amp; Social</span></div>
+        <div class="product-grid">
+          <article class="card product-card">
+            <h3>Google Ads (PPC)</h3>
+            <p>Capture high-intent buyers instantly. Targeted campaigns that maximize your ROI and minimize wasted ad spend.</p>
+            <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
+          </article>
+          <article class="card product-card">
+            <h3>Google Performance Max (PMax)</h3>
+            <p>One AI-powered campaign across all of Google: Search, YouTube, Display, Discover, Gmail, and Maps. Maximum reach, maximum conversions.</p>
+            <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
+          </article>
+          <article class="card product-card">
+            <h3>YouTube Ads</h3>
+            <p>Reach audiences with compelling video content before and during the videos they love, pay only when they engage.</p>
+            <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
+          </article>
+          <article class="card product-card">
+            <h3>Meta Ads (FB/IG)</h3>
+            <p>Engage your ideal demographic with thumb-stopping creative and hyper-targeted audience segments on Facebook &amp; Instagram.</p>
+            <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
+          </article>
+          <article class="card product-card">
+            <h3>TikTok Ads</h3>
+            <p>Tap into the fastest-growing platform. Authentic, engaging video campaigns that drive explosive brand awareness.</p>
+            <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
+          </article>
+          <article class="card product-card">
+            <h3>Snapchat Ads</h3>
+            <p>Connect with a younger, highly engaged audience through immersive full-screen Snapchat ad experiences.</p>
+            <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
+          </article>
+          <article class="card product-card">
+            <h3>LinkedIn Ads</h3>
+            <p>Target decision-makers by job title, company size, and industry. The #1 platform for B2B lead generation.</p>
+            <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
+          </article>
+        </div>
+      </div>
+      <div class="product-category">
+        <div class="category-head"><span class="category-pill">Cross-Media Solutions</span></div>
+        <div class="product-grid">
+          <article class="card product-card wide">
+            <h3>Demand Builder: Meta + TikTok Ads</h3>
+            <p>Pair Meta ads (Facebook and Instagram) with TikTok ads to capture the attention of a highly qualified audience and build demand before their buying journey begins. LocaliQ&rsquo;s Cross-Media Optimization (XMO) technology optimizes visibility and engagement across Facebook, Instagram, TikTok, and Snapchat.</p>
+            <div class="stat-callout">
+              <div class="stat">140% higher engagement rate</div>
+              <div class="stat-sub">Based on a 2025-2026 LocaliQ customer study</div>
+            </div>
+            <ul class="check-list two-col">
+              <li>Reach future customers across Facebook, Instagram, TikTok, and Snapchat</li>
+              <li>Target precisely using first-party data</li>
+              <li>Build demand through social engagement and website traffic</li>
+              <li>Use XMO technology to shift budget toward affordable, qualified impressions</li>
+              <li>Expand reach with retargeting and lookalike audiences</li>
+              <li>Track visibility, engagement, traffic, and campaign results in one place</li>
+            </ul>
+            <div class="product-links">
+              <a class="learn" href="https://localiq.com/products/cross-media-optimization/" target="_blank" rel="noopener">Learn More About Demand Builder <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="product-category">
+        <div class="category-head"><span class="category-pill">Branded Content</span></div>
+        <div class="product-grid">
+          <article class="card product-card wide">
+            <h3>Branded Content: Tell Your Story</h3>
+            <p>Create memorable connections with a targeted audience through sponsored storytelling across trusted USA TODAY Network national and local publications. Educate, engage, and position your solution as the choice early in the decision process.</p>
+            <ul class="check-list two-col">
+              <li>Support SEO &amp; GEO: content can be published to allow LLM crawlability, helping increase visibility in AI-powered discovery</li>
+              <li>Turnkey content strategy and production from the USA TODAY Network team, with experience serving over 450 local advertisers</li>
+              <li>Articles: build awareness, educate, and engage; measure attention time, clicks to your site, and direct response or conversions</li>
+              <li>Infographics: simplify complex information through visual storytelling; measure scroll depth, attention time, and clicks to your site</li>
+              <li>Quizzes, interactives &amp; video: build awareness, brand favorability, and engagement; measure on-page clicks, attention time, video views/completion rate, and clicks to your site</li>
+              <li>Custom stories and local influencer collaborations tailored to your goals and budget</li>
+              <li>30 days of promotion on home pages and section fronts on select network sites, plus one week of Facebook Ads</li>
+              <li>Headline and image optimization to improve campaign performance</li>
+              <li>Content remains on the network&rsquo;s news sites after the campaign ends</li>
+            </ul>
+            <div class="product-links">
+              <a class="learn" href="https://www.usatodayco.com/local-brands-map/" target="_blank" rel="noopener">Explore USA TODAY&rsquo;s Local Publications <span aria-hidden="true">&rarr;</span></a>
+              <a class="learn" href="https://localiq.com/blog/branded-content/" target="_blank" rel="noopener">Guide to Branded Content Success <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="product-category">
+        <div class="category-head"><span class="category-pill">Display &amp; Streaming</span></div>
+        <div class="product-grid">
+          <article class="card product-card">
+            <h3>Targeted Display Ads</h3>
+            <p>Stay top-of-mind. Follow your potential customers across the web with premium banner placements on top websites.</p>
+            <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
+          </article>
+          <article class="card product-card">
+            <h3>Connected TV &amp; Streaming</h3>
+            <p>Advertise on Hulu, Roku, Peacock, and 100+ streaming platforms. Reach cord-cutters watching their favorite shows.</p>
+            <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
+          </article>
+          <article class="card product-card">
+            <h3>Household Ad Targeting</h3>
+            <p>Target specific households by address list. Serve the same ad across every device in a home, TV, phone, tablet, and laptop.</p>
+            <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
+          </article>
+        </div>
+      </div>
+      <div class="product-category">
+        <div class="category-head"><span class="category-pill">Location &amp; Social</span></div>
+        <div class="product-grid">
+          <article class="card product-card">
+            <h3>Geofencing</h3>
+            <p>Draw a virtual fence around competitor locations or specific neighborhoods to serve ads directly to mobile devices inside.</p>
+            <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
+          </article>
+          <article class="card product-card">
+            <h3>Event Geofencing</h3>
+            <p>Target attendees at trade shows, events, and conferences in real-time, then remarket to them for 30 days after.</p>
+            <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
+          </article>
+          <article class="card product-card">
+            <h3>Social Media Marketing</h3>
+            <p>Done-for-you social media management, boosted posts, and Reels that build your brand and engage your community.</p>
+            <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
+          </article>
+        </div>
+      </div>
+      <div class="product-category">
+        <div class="category-head"><span class="category-pill">SEO, GEO &amp; Web</span></div>
+        <div class="product-grid">
+          <article class="card product-card">
+            <h3>SEO (Search Engine Optimization)</h3>
+            <p>Built for modern discovery. Customers find businesses through search engines, maps, reviews, and AI answers. We keep you visible wherever they search, ask, and decide.</p>
+            <ul class="check-list">
+              <li>4 Google Business Profile posts per month</li>
+              <li>12-18 pages of optimized content</li>
+              <li>Enhanced &amp; additional structured data opportunities</li>
+              <li>Premium listings on 50+ directories (Google, Apple Maps, Yelp &amp; more)</li>
+              <li>GEO reporting included: impressions, clicks, conversions, LLM referrals &amp; sessions</li>
+            </ul>
+            <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
+          </article>
+          <article class="card product-card">
+            <h3>AEO (Answer Engine Optimization)</h3>
+            <p>Optimizing to be the direct answer for question-style queries in search, voice assistants, and AI answer boxes.</p>
+            <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
+          </article>
+          <article class="card product-card">
+            <h3>GEO (Generative Engine Optimization)</h3>
+            <p>Optimizing to be mentioned and recommended inside long-form AI-generated answers on Perplexity, ChatGPT, Gemini, Copilot, Claude, and more.</p>
+            <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
+          </article>
+          <article class="card product-card">
+            <h3>Website Design</h3>
+            <p>High-converting, mobile-responsive websites built to turn traffic into paying customers with lightning-fast load times.</p>
+            <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
+          </article>
+        </div>
+      </div>
+      <div class="product-category">
+        <div class="category-head"><span class="category-pill">Tracking &amp; Analytics</span></div>
+        <div class="product-grid">
+          <article class="card product-card">
+            <h3>Full Media Lead Tracking</h3>
+            <p>Know exactly which campaigns, keywords, and ads generate your best leads. End-to-end attribution across every channel.</p>
+            <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
+          </article>
+          <article class="card product-card">
+            <h3>Google Analytics (GA4)</h3>
+            <p>Expert GA4 setup, configuration, and reporting, so you always have a clear picture of what&rsquo;s working and what&rsquo;s not.</p>
+            <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
+          </article>
+        </div>
+      </div>
+      <div class="product-category">
+        <div class="category-head"><span class="category-pill">Print &amp; Direct Mail</span></div>
+        <div class="product-grid">
+          <article class="card product-card">
+            <h3>Direct Mail</h3>
+            <p>Reach the right customers right at their doorstep. Advanced geographic, demographic, and behavioral targeting, custom design and printing, personalized messaging with variable data, and performance tracking via call tracking and QR codes. Backed by the USA TODAY Network.</p>
+            <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
+          </article>
+        </div>
+      </div>
+      <div class="product-category">
+        <div class="category-head"><span class="category-pill">AI Automation</span></div>
+        <div class="product-grid">
+          <article class="card product-card">
+            <h3>AI Live Chat</h3>
+            <p>Never miss a website lead. Intelligent chatbots engage visitors 24/7, answering questions and booking appointments.</p>
+            <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
+          </article>
+          <article class="card product-card">
+            <h3>AI SMS Marketing</h3>
+            <p>Cut through the noise with 98% open rates. Automated text campaigns that nurture leads and drive repeat business.</p>
+            <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
+          </article>
+          <article class="card product-card">
+            <h3>AI Phone Agents</h3>
+            <p>Every call answered. Human-like voice AI to handle inquiries, route calls, and schedule appointments, 24/7.</p>
+            <a class="learn" href="#contact">Ask about this service <span aria-hidden="true">&rarr;</span></a>
+          </article>
+        </div>
       </div>
     </div>
   </section>
